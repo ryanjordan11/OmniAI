@@ -1,0 +1,10 @@
+{
+  "name": "OmniAI Workspace",
+  "description": "A unified AI environment combining the best features of ChatGPT, Gemini, Claude, Grok, and Perplexity with specialized agents.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
